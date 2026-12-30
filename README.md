@@ -28,7 +28,7 @@ Users should be able to:
 
 ### Links
 
-- Live Site URL: [Live Demo](https://launch-countdown-timer-five-xi.vercel.app/)
+- Live Site URL: [Live Demo](https://salah1221.github.io/launch-countdown-timer/)
 
 ## My process
 
